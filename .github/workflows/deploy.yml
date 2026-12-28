@@ -9,5 +9,5 @@ jobs:
     steps:
       - name: Trigger Coolify Deploy
         run: |
-          curl -fsS -H "Authorization: Bearer ${{ secrets.COOLIFY_TOKEN }}" \
+          curl -fsS -X POST -H "Authorization: Bearer ${{ secrets.COOLIFY_TOKEN }}" \
             "http://45.251.115.28:8000/api/v1/deploy?uuid=8ztcdxljrjndxjgsh370hqik&force=false"
